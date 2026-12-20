@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خدماتنا | فارفالا</title>
+  <meta name="description" content="خدمات فارفالا: تصميم وتنسيق حفلات الزفاف، إطلاق المنتجات، والمناسبات الخاصة من الفكرة إلى التنفيذ.">
+  <meta name="theme-color" content="#92502a">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="services">
+  <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="فارفالا — الصفحة الرئيسية">
+        <img src="images/logo.png" alt="شعار فارفالا" width="315" height="298">
+      </a>
+
+      <nav class="primary-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html" data-nav="home">الرئيسية</a>
+        <a href="services.html" data-nav="services">خدماتنا</a>
+        <a href="services.html#packages" data-nav="packages">الباقات</a>
+        <a href="about.html" data-nav="about">من نحن</a>
+        <a href="contact.html" data-nav="contact">تواصل معنا</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-controls="navDrawer" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true" hidden></div>
+
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="قائمة التنقل">
+    <div class="nav-drawer__head">
+      <a class="brand" href="index.html" aria-label="فارفالا — الصفحة الرئيسية">
+        <img src="images/logo.png" alt="شعار فارفالا" width="315" height="298">
+      </a>
+      <button class="drawer-close" type="button" aria-label="إغلاق القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <p class="nav-drawer__eyebrow">فارفالا استوديو</p>
+
+    <nav class="drawer-nav" aria-label="قائمة التنقل الرئيسية">
+      <a href="index.html" data-nav="home">الرئيسية <span>01</span></a>
+      <a href="services.html" data-nav="services">خدماتنا <span>02</span></a>
+      <a href="services.html#packages" data-nav="packages">الباقات <span>03</span></a>
+      <a href="about.html" data-nav="about">من نحن <span>04</span></a>
+      <a href="contact.html" data-nav="contact">تواصل معنا <span>05</span></a>
+    </nav>
+
+    <div class="nav-drawer__cta">
+      <p>لنصمم مناسبتك القادمة معاً.</p>
+      <a class="btn btn--primary" href="contact.html">تواصل معنا</a>
+    </div>
+
+    <div class="nav-drawer__social" aria-label="روابط التواصل">
+      <a href="https://wa.me/966547878520" data-link="whatsapp" target="_blank" rel="noopener noreferrer">
+        <img src="images/icon-whatsapp.png" alt="" width="192" height="192">واتساب
+      </a>
+      <a href="https://www.instagram.com/farfalle_party?gwpx=ZDNlZDc0MzIxNw==" data-link="instagram" target="_blank" rel="noopener noreferrer">
+        <img src="images/icon-instagram.png" alt="" width="214" height="214">إنستغرام
+      </a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="page-head services-head" aria-labelledby="servicesTitle">
+      <div class="container">
+        <h1 class="reveal" id="servicesTitle">خدماتنا</h1>
+        <p class="page-head__text reveal">نصمم لكل مناسبة طابعها الخاص ، من الفكرة إلى التنفيذ</p>
+      </div>
+    </section>
+
+    <section class="services-list" id="services" aria-label="الخدمات والباقات">
+      <div class="container">
+        <div class="services-grid" id="packages" aria-label="قائمة الخدمات">
+          <a class="service-card service-card--weddings reveal" href="weddings.html" aria-label="حفلات الزفاف: تنسيق الكوشة والممر والطاولات والزهور — استعرض الأعمال">
+            <div class="service-card__media">
+              <img src="images/wedding-stage.webp" alt="كوشة زفاف كلاسيكية بستائر وردية وزهور من تنفيذ فارفالا" width="1178" height="1434" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h2 class="service-card__title">حفلات الزفاف</h2>
+              <p class="service-card__desc">تنسيق الكوشة والممر والطاولات والزهور</p>
+            </div>
+          </a>
+
+          <a class="service-card service-card--products reveal" href="products.html" aria-label="إطلاق المنتجات: تصميم تجربة تعكس هوية العلامة وتبرز المنتج — استعرض الأعمال">
+            <div class="service-card__media">
+              <img src="images/product-launch.webp" alt="منصة عرض منتجات Mon Secret بتنسيق زهور وإضاءة دافئة" width="900" height="1600" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h2 class="service-card__title">إطلاق منتجات</h2>
+              <p class="service-card__desc">تصميم تجربة تعكس هوية العلامة وتبرز المنتج</p>
+            </div>
+          </a>
+
+          <a class="service-card service-card--special reveal" href="special.html" aria-label="المناسبات الخاصة: تنسيق حفلات التخرج والخطوبة — استعرض الأعمال">
+            <div class="service-card__media">
+              <img src="images/wedding-table.webp" alt="طاولة عشاء منسقة بزهور غنية وقطع أنيقة لمناسبة خاصة" width="1222" height="1600" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h2 class="service-card__title">المناسبات الخاصة</h2>
+              <p class="service-card__desc">تنسيق حفلات التخرج والخطوبة</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="services-cta reveal">
+          <a class="btn btn--primary" href="contact.html">ناقش معنا تفاصيل مناسبتك</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="فارفالا — الصفحة الرئيسية">
+            <img src="images/logo.png" alt="شعار فارفالا" width="315" height="298" loading="lazy">
+          </a>
+          <p class="footer__tagline">استوديو سعودي لتصميم وتنسيق المناسبات؛ نصنع لكل مناسبة هوية تعكس ذوق أصحابها أو هوية العلامة التجارية.</p>
+        </div>
+
+        <div>
+          <h3 class="footer__title">روابط سريعة</h3>
+          <nav class="footer-links" aria-label="روابط سريعة">
+            <a href="index.html">الرئيسية</a>
+            <a href="services.html">خدماتنا</a>
+            <a href="services.html#packages">الباقات</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+          </nav>
+        </div>
+
+        <div>
+          <h3 class="footer__title">أعمالنا</h3>
+          <nav class="footer-links" aria-label="تصنيفات الأعمال">
+            <a href="products.html">إطلاق منتجات</a>
+            <a href="weddings.html">حفلات زفاف</a>
+            <a href="special.html">مناسبات خاصة</a>
+          </nav>
+        </div>
+
+        <div>
+          <h3 class="footer__title">ابقَ على تواصل</h3>
+          <div class="footer__social">
+            <a href="https://wa.me/966547878520" data-link="whatsapp" target="_blank" rel="noopener noreferrer">
+              <img src="images/icon-whatsapp.png" alt="" width="192" height="192" loading="lazy">واتساب
+            </a>
+            <a href="https://www.instagram.com/farfalle_party?gwpx=ZDNlZDc0MzIxNw==" data-link="instagram" target="_blank" rel="noopener noreferrer">
+              <img src="images/icon-instagram.png" alt="" width="214" height="214" loading="lazy">إنستغرام
+            </a>
+          </div>
+          <p class="footer__contact-note">شاركنا تفاصيل مناسبتك، ونصمم لك تجربة تعكس ذوقك من الفكرة إلى التنفيذ.</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> فارفالا استوديو. جميع الحقوق محفوظة.</p>
+        <p>صُمم بعناية في المملكة العربية السعودية.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

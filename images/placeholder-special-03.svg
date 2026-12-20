@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" role="img" aria-labelledby="t d">
+  <title id="t">صورة بديلة — مناسبات خاصة 03</title>
+  <desc id="d">رسم توضيحي مؤقت لجلسة حديقة بقوس زهور وفوانيس معلقة، يُستبدل بصورة العمل الأصلية.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B9474"/><stop offset=".5" stop-color="#667252"/><stop offset="1" stop-color="#3E4A34"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".28" r=".62">
+      <stop offset="0" stop-color="#FFE1A8" stop-opacity=".8"/><stop offset="1" stop-color="#FFE1A8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#bg)"/>
+  <circle cx="500" cy="360" r="420" fill="url(#sun)"/>
+  <g fill="none" stroke="#243120" stroke-width="16" stroke-linecap="round" opacity=".55">
+    <path d="M260 990V520a240 240 0 0 1 480 0v470"/>
+  </g>
+  <g fill="none" stroke="#E9D7B8" stroke-width="4" opacity=".55">
+    <path d="M274 990V520a226 226 0 0 1 452 0v470"/><path d="M500 294v696"/>
+  </g>
+  <g fill="#F7DFB0">
+    <circle cx="340" cy="430" r="9"/><circle cx="430" cy="360" r="7"/><circle cx="500" cy="340" r="9"/><circle cx="575" cy="365" r="7"/><circle cx="660" cy="440" r="9"/>
+  </g>
+  <g fill="#FFD993" opacity=".3" filter="url(#blur)">
+    <circle cx="340" cy="430" r="36"/><circle cx="500" cy="340" r="36"/><circle cx="660" cy="440" r="36"/>
+  </g>
+  <g>
+    <circle cx="258" cy="620" r="76" fill="#4A593D"/><circle cx="742" cy="620" r="76" fill="#4A593D"/>
+    <g fill="#D8B9A3"><circle cx="220" cy="590" r="25"/><circle cx="275" cy="575" r="21"/><circle cx="248" cy="645" r="24"/><circle cx="300" cy="635" r="17"/>
+      <circle cx="780" cy="590" r="25"/><circle cx="725" cy="575" r="21"/><circle cx="752" cy="645" r="24"/><circle cx="700" cy="635" r="17"/></g>
+    <g fill="#F6E4D0"><circle cx="240" cy="610" r="11"/><circle cx="290" cy="610" r="9"/><circle cx="760" cy="610" r="11"/><circle cx="710" cy="610" r="9"/></g>
+    <g fill="#9EAA7A"><ellipse cx="176" cy="680" rx="54" ry="24" transform="rotate(-30 176 680)"/><ellipse cx="824" cy="680" rx="54" ry="24" transform="rotate(30 824 680)"/></g>
+    <g fill="#B08A5D"><ellipse cx="190" cy="740" rx="66" ry="28" transform="rotate(-18 190 740)"/><ellipse cx="810" cy="740" rx="66" ry="28" transform="rotate(18 810 740)"/></g>
+  </g>
+  <g opacity=".35" fill="#1F2B1A"><ellipse cx="500" cy="1066" rx="380" ry="60" filter="url(#blur)"/></g>
+  <ellipse cx="500" cy="1010" rx="350" ry="120" fill="#8C795D"/>
+  <ellipse cx="500" cy="990" rx="330" ry="105" fill="#C9B28D"/>
+  <ellipse cx="500" cy="985" rx="250" ry="74" fill="none" stroke="#8F7550" stroke-width="4" opacity=".5"/>
+  <g>
+    <rect x="430" y="900" width="140" height="72" rx="22" fill="#F4E6D0"/>
+    <rect x="446" y="960" width="108" height="46" rx="12" fill="#A76847"/>
+    <ellipse cx="500" cy="900" rx="54" ry="13" fill="#FFF8EC"/>
+    <rect x="330" y="985" width="76" height="56" rx="18" fill="#D4A56E"/>
+    <rect x="594" y="985" width="76" height="56" rx="18" fill="#D4A56E"/>
+    <g fill="#F6E0C4"><circle cx="300" cy="940" r="20"/><circle cx="280" cy="968" r="14"/><circle cx="700" cy="940" r="20"/><circle cx="720" cy="968" r="14"/></g>
+  </g>
+  <g fill="#F7DFB0">
+    <circle cx="180" cy="1040" r="7"/><circle cx="225" cy="1090" r="5"/><circle cx="775" cy="1090" r="5"/><circle cx="820" cy="1040" r="7"/><circle cx="100" cy="890" r="5"/><circle cx="900" cy="890" r="5"/>
+  </g>
+  <g fill="#F7EBD8" opacity=".85" font-family="Segoe UI, Tahoma, sans-serif" text-anchor="end" direction="rtl">
+    <text x="940" y="88" font-size="27" font-weight="700">مناسبات خاصة · صورة بديلة 03</text>
+    <text x="940" y="122" font-size="20" opacity=".85">استبدل الملف: placeholder-special-03.svg</text>
+  </g>
+</svg>
